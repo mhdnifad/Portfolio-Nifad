@@ -14,7 +14,7 @@ const projects = [
       "A real-time business operations management platform designed to streamline core organizational workflows including inventory tracking, order processing, and operational analytics with live dashboards.",
     tools: "ASP.NET Core MVC, Web API, SQL Server, Entity Framework Core, SignalR, Bootstrap",
     link: "https://aurora-client.onrender.com/",
-    image: "/images/Aurora Ops.png",
+    image: `${import.meta.env.BASE_URL}images/Aurora Ops.png`,
   },
   {
     name: "E-Commerce Application",
@@ -23,7 +23,7 @@ const projects = [
       "A fully functional e-commerce platform with customer and admin modules, featuring product browsing, cart management, guest checkout, Stripe payment integration, and comprehensive order management.",
     tools: "ASP.NET Core MVC, SQL Server, Entity Framework Core, Bootstrap, Stripe",
     link: "https://ecommercemini.onrender.com",
-    image: "/images/E-commerce App.png",
+    image: `${import.meta.env.BASE_URL}images/E-commerce App.png`,
   },
 ];
 
@@ -38,7 +38,7 @@ const Work = () => {
         .getBoundingClientRect().left;
       const rect = box[0].getBoundingClientRect();
       const parentWidth = box[0].parentElement!.getBoundingClientRect().width;
-      let padding: number =
+      const padding: number =
         parseInt(window.getComputedStyle(box[0]).padding) / 2;
       translateX =
         rect.width * box.length - (rectLeft + parentWidth) + padding;
@@ -46,7 +46,7 @@ const Work = () => {
 
     setTranslateX();
 
-    let timeline = gsap.timeline({
+    const timeline = gsap.timeline({
       scrollTrigger: {
         trigger: ".work-section",
         start: "top top",
