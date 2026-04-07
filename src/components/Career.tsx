@@ -15,43 +15,45 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <h5>MG University, Kerala, India</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2021–2024</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed Bachelor of Computer Applications degree, building a
+              strong foundation in computer science, programming, and software
+              development principles.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Full Stack Developer Intern</h4>
+                <h5>Luminar TechnoLab, Cochin, Kerala</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024–2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Developed full-stack web applications using ASP.NET Core MVC and
+              MERN Stack technologies. Designed and implemented RESTful APIs,
+              built responsive UIs with React.js, Next.js, and Tailwind CSS.
+              Implemented authentication, RBAC, and optimized MongoDB and SQL
+              Server queries. Collaborated in Agile teams using Git/GitHub.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Software Engineer</h4>
+                <h5>Full Stack (.NET & MERN Stack)</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Seeking an opportunity to apply my full-stack development skills
+              and continue growing as part of a professional development team.
+              Based in Dubai, UAE with immediate availability.
             </p>
           </div>
         </div>

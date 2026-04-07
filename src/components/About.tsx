@@ -6,9 +6,16 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Detail-oriented Full Stack Developer with hands-on experience
+          developing web applications using MERN Stack technologies (React.js,
+          Node.js, Express.js, MongoDB) and ASP.NET Core MVC. Experienced in
+          building RESTful APIs, implementing authentication and Role-Based
+          Access Control (RBAC), integrating payment gateway services, and
+          performing CRUD operations using SQL Server and MongoDB. Skilled in
+          developing responsive user interfaces, optimizing database queries,
+          and deploying applications to cloud platforms. Familiar with Agile
+          methodologies, Git version control, and the Software Development Life
+          Cycle (SDLC).
         </p>
       </div>
     </div>
